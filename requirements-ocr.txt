@@ -1,0 +1,2 @@
+# Windows / Linux 图内零遮挡贴标所需本地 OCR 引擎（macOS 默认使用系统原生 Vision，无需安装本文件）
+rapidocr-onnxruntime>=1.3.0

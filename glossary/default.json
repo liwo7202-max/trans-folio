@@ -1,0 +1,5 @@
+{
+  "domain": "general-academic-and-technical",
+  "description": "通用学术论文、书籍与技术手册默认术语表模板。开跑前可由 Agent 自动扫描目标 PDF 前 5 页补充专属术语，或选用 glossary/presets/ 下的领域预设。",
+  "terms": {}
+}

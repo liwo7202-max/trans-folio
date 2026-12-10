@@ -1,0 +1,30 @@
+# Secrets & local config (NEVER commit!)
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Compiled native OCR binary (built locally on macOS)
+scripts/macos_ocr
+
+# Runtime workspaces & generated books
+workspaces/
+_tmp/
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.listing
+*.synctex.gz
+
+# OS files
+.DS_Store
+Thumbs.db
