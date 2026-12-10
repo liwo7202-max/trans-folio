@@ -22,12 +22,19 @@
 
 ## 一句话安装到你的 Agent 软件
 
-### 方式 1：使用 Agent Skills CLI（推荐）
+### 方式 1：直接发一句话给 Agent 自动安装（最推荐）
+把下面这句话直接粘贴发送给你的 AI Agent（Codex / Claude Code / Antigravity / WorkBuddy 等），它会自动克隆安装到对应 Skills 目录并帮你做完环境体检：
+
+```text
+请帮我安装 GitHub 仓库 https://github.com/liwo7202-max/trans-folio 作为我的本地 Skill，安装完成后运行它的 scripts/00_check_env.py 帮我检查电脑环境，并指导我配置好 .env 隐藏文件。
+```
+
+### 方式 2：使用 Agent Skills CLI
 ```bash
 npx skills add liwo7202-max/trans-folio
 ```
 
-### 方式 2：直接克隆到对应 Agent 的 Skills 目录
+### 方式 3：手动克隆到对应 Agent 的 Skills 目录
 ```bash
 # Codex / OpenAI Agents
 git clone https://github.com/liwo7202-max/trans-folio.git ~/.codex/skills/trans-folio
